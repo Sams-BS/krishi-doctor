@@ -4,6 +4,8 @@ A website for farmers in Bangladesh. Choose a crop (Rice, Potato, Tomato or Mang
 
 **Live:** https://sams-bs.github.io/krishi-doctor/
 
+Made for our CSE400B capstone project at East West University: "Intelligent Crop Disease Diagnosis and Context-aware Agricultural Recommendation System". Final model ConvNeXt-Tiny: 98.69% test accuracy, 0.9617 macro-F1 on 37 classes.
+
 - The disease model (ConvNeXt-Tiny, ONNX) runs inside the phone's browser, so the photo never leaves the phone.
 - Model file: https://huggingface.co/Sams72/crop-disease-models (`convnext_tiny.onnx` and `calibration_for_app.json`)
 - Weather: Open-Meteo. Place names and map: OpenStreetMap.
@@ -31,3 +33,7 @@ tools/              Excel -> knowledge_base.json
 ## Run on a laptop
 
 Open the folder in VS Code and use the Live Server extension (double-clicking `index.html` does not work because the site uses JavaScript modules).
+
+## Updating the site
+
+Edit a file here on GitHub (pencil icon, then Commit). GitHub Pages updates the live site in a minute or two. This repository and the Hugging Face model repository must stay public, or the site cannot load.
